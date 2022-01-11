@@ -1,1 +1,1 @@
-Welcome to the kangur-photo-init wiki!
+*  in specific article make photos be mapped
