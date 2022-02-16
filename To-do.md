@@ -1,1 +1,2 @@
-* Add CMS in the future
+* Add CMS
+* Maybe change tailwind for plain CSS or SCSS
